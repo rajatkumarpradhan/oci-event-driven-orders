@@ -1,0 +1,6 @@
+# Copy to terraform.tfvars and fill in. terraform.tfvars is git-ignored.
+region           = "ap-hyderabad-1"
+compartment_ocid = "ocid1.compartment.oc1..example..."
+db_admin_password = "change-me-16+-chars"
+db_secret_ocid   = "ocid1.vaultsecret.oc1.ap-hyderabad-1.example..."
+image_digest     = "hyd.ocir.io/<tenancy>/order-worker:1.0.0"
